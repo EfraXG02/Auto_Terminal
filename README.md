@@ -9,9 +9,9 @@ Terminal funcional escrito em Shell puro.
 - Executar comandos
 
 ## Como usar
-git clone https://github.com/teu-usuario/repo
-cd repo
-sh terminal.sh
+git clone https://github.com/EfraXG02/Auto_Terminal
+cd Auto_Terminal
+./automate.sh
 
 ## Autor
 Feito por [EfraXG02] — estudante de engenharia
