@@ -1,2 +1,18 @@
-# Auto_Terminal
-Script feito em Shell com a finalidade de facilitar o uso do terminal para curiosos que desejam mexer no linux, fazendo coisas Básicas como mover, renomear, criar,deletar, copiar, visualizar e outras funções interessantes do terminal. 
+# Terminal Simulado em Shell
+
+Terminal funcional escrito em Shell puro.
+
+## Funcionalidades
+- CRUD completo de ficheiros e diretórios
+- Navegação pelo sistema
+- Copiar, mover, renomear
+- Executar comandos
+
+## Como usar
+git clone https://github.com/teu-usuario/repo
+cd repo
+sh terminal.sh
+
+## Autor
+Feito por [EfraXG02] — estudante de engenharia
+apaixonado por Linux e cybersecurity
