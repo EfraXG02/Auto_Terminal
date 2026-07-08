@@ -1,0 +1,2 @@
+Line 1: O cat serve para ver o conteudo dentro do ficheiro! Com ele podemos tambem alterar, cortar ou apagar ou subscrever o conteudo do ficheiro e podemos tambem add uma nova informacao ou daodos
+cat
